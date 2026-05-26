@@ -1,0 +1,24 @@
+Alguna buenas practicas a tener en cuenta:
+
+En el sector de explorer noveno piso, los archivos:
+-No pueden estar en mayusculas los archivo.
+-No puede haber espacio en los nombres de los archivos.
+
+Depues en los index.
+-hay que respetar los rangos, no puede estar el H2 arriba del H1.
+-en los routeos cuando ponemos una pagina distinta al index deber ter ./...
+-los alt deben estar detallados.
+-las clases en minusculas.
+-se debe respetar el orden y linea del indentado, las etiquetas deben estar en la misma linea.
+-tamaño de las imagenes( ya bajar la resolucion en i love img)
+-navbar fijo.
+-completar los titles en head de cada html.
+-contraste de los colores entre el fondo y las letras (pagina colours.co)
+
+
+Metadatos: se encuentran en el head, todo lo que se encuentra en el head es lo de atras
+de escenario, lo que no ven los usuarios.
+Sirve tambien para darle informacion a los motores de busqueda.
+Meta: UTF-8 es para que agregue los tildes, y la eñe.
+Meta: viewport y content es para que cuando se vea en mobile escale bien la pagina.
+

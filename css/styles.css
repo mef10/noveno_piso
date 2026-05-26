@@ -1,0 +1,625 @@
+															/*-- Reset --*/
+* {                  
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	background-color: rgb(245, 196, 204); 
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+															/*-- Encabezado --*/
+header {
+	background-color: rgb(26, 188, 156);
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-wrap: wrap;
+	padding: 10px 20px;
+	z-index: 1000;
+}
+
+.logo-nombre {
+	display: flex;
+	align-items: center;
+	text-decoration: none;
+	flex-wrap: wrap;
+	color: rgb(51, 51, 51);
+	gap: 20px;
+}
+
+.logonp {
+	width: 60px;
+	margin-right: 10px;
+}
+
+h1 {
+	font-size: 2.5rem;
+	text-shadow: 1px 1px rgb(5, 0, 0);
+}
+
+.form-buscador {
+	display: flex;
+	width: 36%;
+
+}
+
+.buscador-input {
+	width: 100%;
+	padding: 8px 15px;
+	border: 1px solid rgb(51, 51, 51);
+	border-radius: 10px 0 0 20px;
+}
+
+.buscador-button {
+	padding: 8px 15px;
+	border: 1px solid rgb(51, 51, 51);
+	border-left: none;
+	background-color: rgb(245, 196, 204);
+	border-radius: 0 20px 10px 0;
+				
+}
+.buscador-button:active {
+	background-color: rgb(236, 118, 138);
+}
+
+.loguear {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+.loguear-boton {
+	padding: 8px 16px;
+	border-radius: 20px;
+	text-decoration: none;
+	font-size: 0.9rem;
+	background-color: rgb(245, 196, 204);
+	color:rgb(51, 51, 51) ;
+}
+
+
+.loguear-boton:hover {
+	background-color: rgb(0, 86, 179);
+	color:rgb(204, 204, 204);
+}
+
+
+									/*-----BARRA DE NAVEGACION-----*/
+.navbar{
+	background-color: rgb(26, 26, 26);
+	position: sticky;
+	top:0;
+	padding-bottom: 5px;
+	z-index: 1000;
+}
+
+
+.navbar-nav li{
+	list-style: none;                   
+	padding: 5px;
+}
+
+.navbar-nav li a{
+	text-decoration: none;                   
+	color:white;                             
+	font-size: 15px;
+}
+												/*-----ASIDE-----*/
+aside{
+	background-color: white;
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	position: sticky;
+	top: 48px;
+	border-bottom: 0.5px solid black;
+	padding-bottom: 0.5px;
+	z-index: 999;
+}
+
+											 
+.aside-hotsale{
+	width: 40%; 
+	height: auto;
+}
+
+												/*-----CONTENIDO-----*/
+main {
+    max-width: 80%;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 16px;
+    box-sizing: border-box;
+}
+
+main h2 {
+    text-align: center;
+    color: rgb(26, 26, 26);
+    font-size: 1.8rem;
+    text-transform: uppercase;
+
+}
+
+		        /*--PRODUCTOS--*/
+.main-productos, .productos-bg-bordes{
+    display: flex;
+	flex-direction: column;
+    padding: 20px;
+}
+
+.productos-bg-bordes {
+	background-color: rgb(245, 196, 204);
+	border-radius: 30px;
+	gap: 30px;
+}
+
+.productos-indumentaria {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 20px;
+}
+
+.productos-np{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+	width: 100%;
+	position: relative;
+}
+.novedad h4{
+	color: white;
+    background-color: black;
+    position: absolute;
+    right: -10px;
+    padding: 5px;
+    margin: 28px;
+	font-size: 15px;
+	border-radius: 10px;
+}
+
+.productos-np img {
+	margin: 20px;
+    border-radius: 30px;
+	width: 90%;
+}
+
+.productos-np .codigo-precio {
+	text-align: center;
+    color: rgb(26, 26, 26);
+    font-size: 1rem;
+	padding: 5px;
+    background-color: rgb(0, 86, 179);
+	color:rgb(204, 204, 204);
+	border-radius: 10px;
+}
+
+		        /*--COMO COMPRAR--*/
+.main-comprar {
+	list-style: none;
+    padding: 0;
+    margin: 30px auto;
+}
+
+.main-comprar li {
+  	background-color: rgb(245, 196, 204);
+    border: 1px solid black;
+    border-radius: 8px;
+    margin-bottom: 12px;
+	padding: 14px 20px;
+
+}
+
+		        /*--CONTACTO--*/
+.main-contacto {
+    list-style: none;
+    padding: 0;
+    margin: 30px auto;
+    max-width: 440px;
+}
+
+.main-contacto li {
+  	background-color: rgb(245, 196, 204);
+    border: 1px solid black;
+    border-radius: 8px;  
+    margin-bottom: 12px;       
+    text-align: center;
+    transition: all 0.2s ease-in-out;
+	display: flex;
+	flex-direction: column;
+}
+
+.main-contacto a, .main-contacto .direccion{
+    padding: 14px 20px;
+    color:rgb(51, 51, 51) ;
+    text-decoration: none;
+    margin: 0;
+}
+
+.main-contacto li:hover {
+	background-color: rgb(0, 86, 179);
+	transform: translateY(-1px);
+}
+.main-contacto a:hover, .main-contacto .direccion:hover {
+    color:rgb(204, 204, 204);
+}
+
+.main-contacto li:last-child {
+    border: none;
+    background: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.main-contacto iframe {
+    border-radius: 10px; 
+    width: 100%;
+    max-width: 440px;
+    height: 300px;
+}
+
+                /*-- RECLAMOS--*/
+.main-h3{
+    color: rgb(26, 26, 26);
+    font-size: 1.2rem;
+    text-transform: uppercase;
+	padding-top: 10px;
+	text-align: center;
+}
+
+.main-reclamos {
+	display: flex;
+	justify-content: space-evenly;
+    text-align: center;
+	gap: 10px;
+}
+
+.main-reclamos div {
+	background-color: rgb(245, 196, 204);
+    border: 1px solid black;
+    border-radius: 8px;
+    margin-bottom: 10px;
+	padding: 5px 20px;
+}
+
+.main-reclamos label{
+	font-size: 1.2rem;
+}
+.main-reclamos input {
+	padding: 10px;
+	border: 1px solid rgb(51, 51, 51);
+	border-radius: 10px;
+	width: 100%;
+	margin-bottom: 10px;
+}
+
+.main-comentarios {
+	display: flex;
+	flex-direction: column;
+    text-align: center;
+	background-color: rgb(245, 196, 204);
+    border: 1px solid black;
+    border-radius: 8px;
+    margin-bottom: 10px;
+	padding: 5px 20px;
+}
+
+.main-comentarios label{
+	font-size: 1.2rem;
+}
+
+.main-comentarios textarea {
+	padding: 10px;
+	padding-bottom: 50px;
+	border: 1px solid rgb(51, 51, 51);
+	border-radius: 10px;
+	width: 100%;
+	margin-bottom: 20px;
+}
+
+.reclamo-enviar {
+	display: flex;
+	justify-content: center;
+}
+.reclamo-enviar input{
+	padding:8px 16px;
+	border-radius: 10px;
+	font-size: 1rem;
+	background-color: rgb(245, 196, 204);
+	color:rgb(51, 51, 51);
+	border: 1px solid rgb(51, 51, 51);
+}
+
+.reclamo-enviar input:hover {
+	background-color: rgb(0, 86, 179);
+	color:rgb(204, 204, 204);
+}
+																		/*----PIE DE PAGINA------*/
+
+footer {
+	background-color: rgb(26, 26, 26);
+	color: rgb(255, 255, 255);
+	padding: 40px 20px 20px 20px;
+}
+.accordion{
+	margin: -15px;
+	padding: 0;
+}
+
+.accordion-item, .accordion-button {
+	background-color: rgb(26, 26, 26);
+	color: rgb(255, 255, 255);
+}
+
+.accordion-item {
+	border: none;
+	position: relative;
+	display: flex;
+	justify-content: center; 
+	align-items: center;
+	flex-direction: column;
+}
+
+.accordion-button {
+	color: rgb(136, 136, 136);
+	font-size: 18px;
+	text-transform: uppercase;
+}
+
+.accordion-button::after {
+	filter: invert(1) brightness(2);
+	position: absolute;
+	margin-left: 0;
+	right: -20px;
+}
+
+.accordion-item .accordion-button {
+	background-color: rgb(26, 26, 26);
+	color: rgb(255, 255, 255);
+	box-shadow: none;
+}
+
+.footer-contenedor {
+	max-width: 1200px;
+	margin: 0 auto;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 30px;
+}
+
+.footer-enlaces {
+	flex: 1;
+	min-width: 250px;
+}
+		
+.footer-titulos {
+	font-size: 15px;
+	margin-bottom: 20px;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+	border-bottom: 2px solid rgb(51, 51, 51);
+	padding-bottom: 8px;
+}
+		
+.footer-nav {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+		
+.footer-nav a {
+	color: rgb(204, 204, 204);
+	text-decoration: none;
+	font-size: 14px;
+	transition: color 0.3s ease;
+}
+		
+.footer-nav a:hover {
+	color: rgb(255, 255, 255);
+}
+		
+
+.footer-medios {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+.img-medios {
+	width: 70px;
+}
+		
+.copyright-defensa {
+	text-align: center;
+	margin-top: 40px;
+	padding-top: 20px;
+	border-top: 1px solid rgb(51, 51, 51);
+	font-size: 13px;
+	color: rgb(204, 204, 204);
+}
+													 /*-- WHATSAPP---*/
+.whatsapp {
+	position: fixed;
+	bottom: 70px;
+	right: 70px;
+	width: 40px;
+	height: 40px;
+	border-radius: 50px;
+	z-index: 1000;
+}
+
+.whatsapp img {
+	width: 70px;
+	height: 70px;
+}
+
+													 /*---- MEDIAQUERIE TABLET------*/
+@media (max-width: 768px){
+
+header {
+	flex-direction: column;
+	gap: 15px;
+	padding: 15px;
+	text-align: center;
+}
+	
+.logo-nombre {
+	justify-content: center;
+	gap: 10px;
+}
+	
+h1 {
+	font-size: 2rem;
+}
+	
+.form-buscador {
+	width: 90%;
+	order: 3;
+}
+	
+.loguear {
+	justify-content: center;
+	width: 100%;
+}
+.loguear-boton {
+	font-size: 1.2rem;
+}
+	
+.productos-indumentaria {
+	grid-template-columns: repeat(2, 1fr);
+}
+}
+
+													 /*---- MEDIAQUERIE MOBILE------*/
+
+@media (max-width:500px) {
+
+															/*-- Encabezado --*/
+header {
+	padding: 10px;
+	gap: 12px;
+}
+
+.logo-nombre {
+	flex-direction: column;
+	gap: 5px;
+}
+
+.logonp {
+	width: 45px;
+	margin-right: 0;
+}
+
+h1 {
+	font-size: 1.4rem;
+}
+
+.form-buscador {
+	width: 100%;
+}
+
+.buscador-input, .buscador-button {
+	padding: 6px 12px;
+	font-size: 1rem;
+}
+
+.loguear {
+	width: 100%;
+	justify-content: space-around;
+	gap: 5px;
+}
+
+.loguear-boton {
+	flex: 1;
+	text-align: center;
+	padding: 8px 10px;
+	font-size: 1rem;
+}
+
+												/*-----ASIDE-----*/
+										 
+.aside-hotsale{
+	display: flex;
+	justify-self: center;
+	
+}
+												/*-----CONTENIDO-----*/
+
+main h2 {
+    font-size: 1.2rem;
+}
+
+		        /*--PRODUCTOS--*/
+
+.main-productos, .productos-bg-bordes{
+
+    padding: 10px;
+}
+.productos-indumentaria{
+    grid-template-columns: 1fr;
+}
+
+.novedad h4{
+
+    right: 4px;
+    padding: 3px;
+    margin: 8px;
+	font-size: 1rem;
+	border-radius: 5px;
+}
+.productos-np img {
+	width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin: 0;
+	margin-bottom: 10px;
+}
+
+		        /*--NAVBAR + COMO COMPRAR + CONTACTO + RECLAMOS--*/
+
+
+.navbar-nav li a, .main-comprar li, .main-contacto a, .main-contacto p, .main-h3, .main-reclamos label, .main-comentarios label {
+    font-size: 1rem;
+}
+
+                /*-- RECLAMOS--*/
+
+
+.main-reclamos {
+	flex-wrap: wrap;
+}
+
+.main-reclamos input {
+	padding: 0;
+	border-radius: 5px;
+}
+    
+                                /*---- FOOTER------*/
+.footer-contenedor {
+    flex-direction: column;
+	justify-content: center;
+}
+	
+.copyright-defensa {
+
+	font-size: 0.9rem;
+}
+
+                                /*---- WHATSAPP------*/
+.whatsapp {
+	bottom: 50px;
+	right: 50px;
+	width: 10px;
+	height: 10px;
+}
+
+.whatsapp img {
+	width: 40px;
+	height: 40px;
+}
+}
