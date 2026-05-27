@@ -535,7 +535,7 @@ h1 {
 }
 
 .loguear-boton {
-	flex: 1;
+	flex-grow: 1;
 	text-align: center;
 	padding: 8px 10px;
 	font-size: 1rem;
