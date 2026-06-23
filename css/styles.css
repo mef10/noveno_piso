@@ -169,6 +169,42 @@ main h2 {
 
 }
 
+
+.carousel-item img{
+    border-radius: 16px;
+	height: 70vh;
+}
+
+.hero-button {
+	padding: 8px 16px;
+	border-radius: 20px;
+	text-decoration: none;
+	font-size: 0.9rem;
+	background-color: rgb(26, 26, 26);
+	color: white;
+	border: 2px solid white;
+}
+
+.hero-button:hover{
+	background-color: rgb(245, 196, 204);
+	color: rgb(26, 26, 26);
+	border: 2px solid black;
+	transform: translateY(-50%)
+}
+		        /*--QUIENES SOMOS--*/
+.main-text-video{
+    display: flex;
+	flex-direction: column;
+    padding: 20px;
+	flex-wrap: wrap;
+}
+
+video{
+	width: 100%;
+	max-width: auto;
+	border-radius: 16px;
+}
+
 		        /*--PRODUCTOS--*/
 .main-productos, .productos-bg-bordes{
     display: flex;
@@ -581,6 +617,10 @@ h1 {
 
 main h2 {
     font-size: 1.2rem;
+}
+.carousel-item img{
+	height: 30vh;
+	
 }
 
 		        /*--PRODUCTOS--*/
