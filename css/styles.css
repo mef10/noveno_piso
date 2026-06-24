@@ -153,7 +153,7 @@ aside{
 
 												/*-----CONTENIDO-----*/
 main {
-    max-width: 80%;
+    max-width: 90%;
     margin: 50px auto;
     padding: 30px;
     background-color: white;
@@ -169,7 +169,8 @@ main h2 {
 
 }
 
-
+		        /*--INDEX--*/
+				
 .carousel-item img{
     border-radius: 16px;
 	height: 70vh;
@@ -189,7 +190,6 @@ main h2 {
 	background-color: rgb(245, 196, 204);
 	color: rgb(26, 26, 26);
 	border: 2px solid black;
-	transform: translateY(-50%)
 }
 		        /*--QUIENES SOMOS--*/
 .main-text-video{
@@ -526,6 +526,7 @@ footer {
 													 /*---- MEDIAQUERIE TABLET------*/
 @media (max-width: 768px){
 
+															/*-- Encabezado --*/
 header {
 	flex-direction: column;
 	gap: 15px;
@@ -554,9 +555,21 @@ h1 {
 .loguear-boton {
 	font-size: 1.2rem;
 }
-	
+												/*-----CONTENIDO-----*/
+       /*----PRODUCTO-----*/
 .productos-indumentaria {
 	grid-template-columns: repeat(2, 1fr);
+}
+
+												/*-----FOOTER-----*/
+.footer-contenedor {
+    flex-direction: column;
+	justify-content: center;
+}
+	
+.copyright-defensa {
+
+	font-size: 0.9rem;
 }
 }
 
@@ -614,14 +627,22 @@ h1 {
 	
 }
 												/*-----CONTENIDO-----*/
-
+												
 main h2 {
     font-size: 1.2rem;
 }
+
+		        /*--INDEX--*/
 .carousel-item img{
-	height: 30vh;
-	
+	height: 30vh;	
 }
+
+.hero-button {
+	padding: 4px 8px;
+	border-radius: 10px;
+	font-size: 0.7rem;
+}
+
 
 		        /*--PRODUCTOS--*/
 
