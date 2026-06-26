@@ -8,481 +8,548 @@
 body {
 	background-color: rgb(245, 196, 204); 
     font-family:Arial, Helvetica, sans-serif;
+	header {
+			background-color: rgb(26, 188, 156);
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			flex-wrap: wrap;
+			padding: 10px 20px;
+			z-index: 1000;
+	
+			div {
+				.logo-nombre {
+					display: flex;
+					align-items: center;
+					text-decoration: none;
+					flex-wrap: wrap;
+					color: rgb(51, 51, 51);
+					gap: 20px;
+	
+					.logonp {
+						width: 60px;
+						margin-right: 10px;
+						animation: moverlogo 2s infinite;
+						position: relative;
+					}
+	
+					@keyframes moverlogo {
+						0% {
+							top: 0px;
+						}
+	
+						25% {
+							top: 0px;
+							left: 5px;
+						}
+	
+						50% {
+							top: 5px;
+							left: 5px;
+						}
+	
+						75% {
+							top: 5px;
+						}
+	
+						100% {
+							left: 0px;
+						}
+					}
+	
+					h1 {
+						font-size: 2.5rem;
+						text-shadow: 1px 1px rgb(5, 0, 0);
+					}
+				}
+	
+			}
+	
+			.form-buscador {
+				display: flex;
+				width: 36%;
+	
+				.buscador-input {
+					width: 100%;
+					padding: 8px 15px;
+					border: 1px solid rgb(51, 51, 51);
+					border-radius: 10px 0 0 20px;
+				}
+	
+				.buscador-button {
+					padding: 8px 15px;
+					border: 1px solid rgb(51, 51, 51);
+					border-left: none;
+					background-color: rgb(245, 196, 204);
+					border-radius: 0 20px 10px 0;
+	
+					&:active {
+						background-color: rgb(236, 118, 138);
+					}
+				}
+	
+			}
+	
+			.loguear {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 10px;
+	
+				.loguear-boton {
+					padding: 8px 16px;
+					border-radius: 20px;
+					text-decoration: none;
+					font-size: 0.9rem;
+					background-color: rgb(245, 196, 204);
+					color: rgb(51, 51, 51);
+					transition: transform 0.2s ease;
+	
+					&:hover {
+						background-color: rgb(0, 86, 179);
+						color: rgb(204, 204, 204);
+						transform: translateY(-3px);
+					}
+				}
+			}
+		}
+	
+		/*-----BARRA DE NAVEGACION-----*/
+		.navbar {
+			background-color: rgb(26, 26, 26);
+			position: sticky;
+			top: 0;
+			padding-bottom: 5px;
+			z-index: 1000;
+	
+			.navbar-nav li {
+				list-style: none;
+				padding: 5px;
+	
+				a {
+					text-decoration: none;
+					color: white;
+					font-size: 15px;
+				}
+			}
+		}
+	
+	
+	
+		/*-----ASIDE-----*/
+		aside {
+			background-color: white;
+			width: 100%;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			position: sticky;
+			top: 48px;
+			border-bottom: 0.5px solid black;
+			padding-bottom: 0.5px;
+			z-index: 999;
+	
+			.aside-hotsale {
+				width: 40%;
+				height: auto;
+			}
+		}
+	
+		/*-----CONTENIDO-----*/
+		main {
+			max-width: 90%;
+			margin: 50px auto;
+			padding: 30px;
+			background-color: white;
+			border-radius: 16px;
+			box-sizing: border-box;
+	
+			h2 {
+				text-align: center;
+				color: rgb(26, 26, 26);
+				font-size: 1.8rem;
+				text-transform: uppercase;
+			}
+	
+			/*--INDEX--*/
+	
+			.carousel-item img {
+				border-radius: 16px;
+				height: 70vh;
+	
+				.hero-button {
+					padding: 8px 16px;
+					border-radius: 20px;
+					text-decoration: none;
+					font-size: 0.9rem;
+					background-color: rgb(26, 26, 26);
+					color: white;
+					border: 2px solid white;
+	
+					&:hover {
+						background-color: rgb(245, 196, 204);
+						color: rgb(26, 26, 26);
+						border: 2px solid black;
+					}
+				}
+			}
+	
+			/*--QUIENES SOMOS--*/
+	
+			.main-text-video {
+				display: flex;
+				flex-direction: column;
+				padding: 20px;
+				flex-wrap: wrap;
+	
+				.main-text {
+					background-color: rgb(245, 196, 204);
+					border: 1px solid black;
+					border-radius: 8px;
+					margin-bottom: 10px;
+					padding: 5px 20px;
+				}
+	
+				video {
+					width: 100%;
+					max-width: auto;
+					border-radius: 16px;
+				}
+			}
+	
+			/*--PRODUCTOS--*/
+			.main-productos {
+				display: flex;
+				flex-direction: column;
+				padding: 20px;
+	
+				.productos-bg-bordes {
+					background-color: rgb(245, 196, 204);
+					border-radius: 30px;
+					gap: 30px;
+					display: flex;
+					flex-direction: column;
+					padding: 20px;
+	
+					.main-h3 {
+						color: rgb(26, 26, 26);
+						font-size: 1.2rem;
+						text-transform: uppercase;
+						padding-top: 10px;
+						text-align: center;
+					}
+	
+					.productos-indumentaria {
+						display: grid;
+						grid-template-columns: repeat(3, 1fr);
+						gap: 20px;
+	
+						.productos-np {
+							display: flex;
+							flex-direction: column;
+							justify-content: center;
+							align-items: center;
+							width: 100%;
+							position: relative;
+	
+							.novedad h4 {
+								color: white;
+								background-color: black;
+								position: absolute;
+								right: -10px;
+								padding: 5px;
+								margin: 28px;
+								font-size: 15px;
+								border-radius: 10px;
+							}
+	
+							.img {
+								margin: 20px;
+								border-radius: 30px;
+								width: 90%;
+								transition: transform 0.2s ease;
+	
+								&:hover {
+									transform: scale(1.1);
+								}
+							}
+	
+							.codigo-precio {
+								text-align: center;
+								color: rgb(26, 26, 26);
+								font-size: 1rem;
+								padding: 5px;
+								background-color: rgb(0, 86, 179);
+								color: rgb(204, 204, 204);
+								border-radius: 10px;
+							}
+						}
+					}
+				}
+			}
+	
+			/*--COMO COMPRAR--*/
+			.main-comprar {
+				list-style: none;
+				padding: 0;
+				margin: 30px auto;
+	
+				li {
+					background-color: rgb(245, 196, 204);
+					border: 1px solid black;
+					border-radius: 8px;
+					margin-bottom: 12px;
+					padding: 14px 20px;
+				}
+			}
+	
+			/*--CONTACTO--*/
+			.main-contacto {
+				list-style: none;
+				padding: 0;
+				margin: 30px auto;
+				max-width: 440px;
+	
+				li {
+					background-color: rgb(245, 196, 204);
+					border: 1px solid black;
+					border-radius: 8px;
+					margin-bottom: 12px;
+					text-align: center;
+					transition: transform 0.2s ease;
+					display: flex;
+					flex-direction: column;
+	
+					&:hover {
+						background-color: rgb(0, 86, 179);
+						transform: translateY(-3px);
+					}
+	
+					&:last-child {
+						border: none;
+						background: none;
+						padding: 0;
+						margin-top: 20px;
+					}
+	
+					a {
+						padding: 14px 20px;
+						color: rgb(51, 51, 51);
+						text-decoration: none;
+						margin: 0;
+	
+						&:hover {
+							color: rgb(204, 204, 204);
+						}
+					}
+	
+					iframe {
+						border-radius: 10px;
+						width: 100%;
+						max-width: 440px;
+						height: 300px;
+					}
+				}
+	
+				.direccion {
+					padding: 14px 20px;
+					color: rgb(51, 51, 51);
+					text-decoration: none;
+					margin: 0;
+	
+					&:hover {
+						color: rgb(204, 204, 204);
+					}
+				}
+			}
+	
+			/*-- RECLAMOS--*/
+			.main-reclamos {
+				display: flex;
+				justify-content: space-evenly;
+				text-align: center;
+				gap: 10px;
+	
+				div {
+					background-color: rgb(245, 196, 204);
+					border: 1px solid black;
+					border-radius: 8px;
+					margin-bottom: 10px;
+					padding: 5px 20px;
+	
+					label {
+						font-size: 1.2rem;
+					}
+	
+					input {
+						padding: 10px;
+						border: 1px solid rgb(51, 51, 51);
+						border-radius: 10px;
+						width: 100%;
+						margin-bottom: 10px;
+					}
+				}
+			}
+	
+			.main-comentarios {
+				display: flex;
+				flex-direction: column;
+				text-align: center;
+				background-color: rgb(245, 196, 204);
+				border: 1px solid black;
+				border-radius: 8px;
+				margin-bottom: 10px;
+				padding: 5px 20px;
+	
+				label {
+					font-size: 1.2rem;
+				}
+	
+				textarea {
+					padding: 10px;
+					padding-bottom: 50px;
+					border: 1px solid rgb(51, 51, 51);
+					border-radius: 10px;
+					width: 100%;
+					margin-bottom: 20px;
+				}
+			}
+	
+			.reclamo-enviar {
+				display: flex;
+				justify-content: center;
+	
+				input {
+					padding: 8px 16px;
+					border-radius: 10px;
+					font-size: 1rem;
+					background-color: rgb(245, 196, 204);
+					color: rgb(51, 51, 51);
+					border: 1px solid rgb(51, 51, 51);
+	
+					&:hover {
+						background-color: rgb(0, 86, 179);
+						color: rgb(204, 204, 204);
+					}
+				}
+			}
+	
+			/*----PIE DE PAGINA------*/
+	
+			footer {
+				background-color: rgb(26, 26, 26);
+				color: rgb(255, 255, 255);
+				padding: 40px 20px 20px 20px;
+	
+				.accordion {
+					margin: -15px;
+					padding: 0;
+	
+					.accordion-item {
+						background-color: rgb(26, 26, 26);
+						color: rgb(255, 255, 255);
+						border: none;
+						position: relative;
+						display: flex;
+						justify-content: center;
+						align-items: center;
+						flex-direction: column;
+						box-shadow: none;
+	
+						.accordion-button {
+							background-color: rgb(26, 26, 26);
+							color: rgb(255, 255, 255);
+							font-size: 18px;
+							text-transform: uppercase;
+							box-shadow: none;
+	
+							&::after {
+								filter: invert(1) brightness(2);
+								position: absolute;
+								margin-left: 0;
+								right: -20px;
+							}
+						}
+					}
+	
+					.footer-contenedor {
+						max-width: 1200px;
+						margin: 0 auto;
+						display: flex;
+						flex-wrap: wrap;
+						justify-content: space-between;
+						gap: 30px;
+	
+						.footer-enlaces {
+							flex: 1;
+							min-width: 250px;
+	
+							.footer-titulos {
+								font-size: 15px;
+								margin-bottom: 20px;
+								text-transform: uppercase;
+								letter-spacing: 1px;
+								border-bottom: 2px solid rgb(51, 51, 51);
+								padding-bottom: 8px;
+	
+								.footer-nav {
+									display: flex;
+									flex-direction: column;
+									gap: 12px;
+	
+									.footer-nav a {
+										color: rgb(204, 204, 204);
+										text-decoration: none;
+										font-size: 14px;
+										transition: color 0.3s ease;
+	
+										&:hover {
+											color: rgb(255, 255, 255);
+										}
+									}
+								}
+	
+								.footer-medios {
+									display: flex;
+									flex-wrap: wrap;
+									gap: 10px;
+	
+									.img-medios {
+										width: 70px;
+									}
+								}
+							}
+						}
+					}
+				}
+	
+				.copyright-defensa {
+					text-align: center;
+					margin-top: 40px;
+					padding-top: 20px;
+					border-top: 1px solid rgb(51, 51, 51);
+					font-size: 13px;
+					color: rgb(204, 204, 204);
+				}
+			}
+	
+			/*-- WHATSAPP---*/
+			.whatsapp {
+				position: fixed;
+				bottom: 70px;
+				right: 70px;
+				width: 40px;
+				height: 40px;
+				border-radius: 50px;
+				z-index: 1000;
+	
+				.whatsapp img {
+					width: 70px;
+					height: 70px;
+				}
+			}
 }
 															/*-- Encabezado --*/
-header {
-	background-color: rgb(26, 188, 156);
-	display: flex;
-	justify-content: space-between;
-	align-items: center;
-	flex-wrap: wrap;
-	padding: 10px 20px;
-	z-index: 1000;
-    
-    div {   
-        .logo-nombre{
-            display: flex;
-	        align-items: center;
-	        text-decoration: none;
-	        flex-wrap: wrap;
-	        color: rgb(51, 51, 51);
-	        gap: 20px;
-            .logonp {
-	            width: 60px;
-	            margin-right: 10px;
-	            animation: moverlogo 2s infinite;
-	            position: relative;
-            }
-            @keyframes moverlogo {
-	            0%{
-		            top: 0px;
-	            }
-	            25%{
-		            top: 0px;
-		            left: 5px;
-	            }
-	            50%{
-		            top: 5px;
-		            left: 5px;
-	            }
-	            75%{
-		            top: 5px;
-		            }
-	            100%{
-		            left: 0px;
-	            }
-            }
 
-            h1 {
-	            font-size: 2.5rem;
-	            text-shadow: 1px 1px rgb(5, 0, 0);
-            }
-        }
-        
-    }
-
-    .form-buscador {
-	    display: flex;
-	    width: 36%;
-        .buscador-input {
-            width: 100%;
-            padding: 8px 15px;
-            border: 1px solid rgb(51, 51, 51);
-            border-radius: 10px 0 0 20px;
-        }
-        .buscador-button {
-            padding: 8px 15px;
-            border: 1px solid rgb(51, 51, 51);
-            border-left: none;
-            background-color: rgb(245, 196, 204);
-            border-radius: 0 20px 10px 0;
-            &:active {
-                background-color: rgb(236, 118, 138);
-            }
-        }
-
-    }
-    .loguear {
-	    display: flex;
-	    flex-wrap: wrap;
-	    gap: 10px;
-        .loguear-boton {
-	        padding: 8px 16px;
-	        border-radius: 20px;
-	        text-decoration: none;
-	        font-size: 0.9rem;
-	        background-color: rgb(245, 196, 204);
-	        color:rgb(51, 51, 51);
-	        transition: transform 0.2s ease;
-            &:hover{
-                background-color: rgb(0, 86, 179);
-	            color:rgb(204, 204, 204);
-	            transform: translateY(-3px);
-            }
-        }
-    }
-}
-									/*-----BARRA DE NAVEGACION-----*/
-.navbar{
-	background-color: rgb(26, 26, 26);
-	position: sticky;
-	top:0;
-	padding-bottom: 5px;
-	z-index: 1000;
-
-    .navbar-nav li{
-	    list-style: none;                   
-	    padding: 5px;
-        a{
-            text-decoration: none;                   
-	        color:white;                             
-	        font-size: 15px;
-        }
-    }
-}
-
-
-
-												/*-----ASIDE-----*/
-aside{
-	background-color: white;
-	width: 100%;
-	display: flex;
-	justify-content: center;
-	align-items: center;
-	position: sticky;
-	top: 48px;
-	border-bottom: 0.5px solid black;
-	padding-bottom: 0.5px;
-	z-index: 999;
-    .aside-hotsale{
-	    width: 40%; 
-	    height: auto;
-    }
-}
-												/*-----CONTENIDO-----*/
-main {
-    max-width: 90%;
-    margin: 50px auto;
-    padding: 30px;
-    background-color: white;
-    border-radius: 16px;
-    box-sizing: border-box;
-    h2 {
-        text-align: center;
-        color: rgb(26, 26, 26);
-        font-size: 1.8rem;
-        text-transform: uppercase;
-    }
-
-		        /*--INDEX--*/
-				
-    .carousel-item img{
-        border-radius: 16px;
-	    height: 70vh;
-        .hero-button {
-	        padding: 8px 16px;
-	        border-radius: 20px;
-	        text-decoration: none;
-	        font-size: 0.9rem;
-	        background-color: rgb(26, 26, 26);
-	        color: white;
-	        border: 2px solid white;
-            &:hover{
-                background-color: rgb(245, 196, 204);
-	            color: rgb(26, 26, 26);
-	            border: 2px solid black;
-            }
-        }
-    }
-    		        /*--QUIENES SOMOS--*/
-
-    .main-text-video {
-        display: flex;
-	    flex-direction: column;
-        padding: 20px;
-	    flex-wrap: wrap;
-        .main-text{
-	        background-color: rgb(245, 196, 204);
-            border: 1px solid black;
-            border-radius: 8px;
-            margin-bottom: 10px;
-	        padding: 5px 20px;
-        }
-        video{
-	        width: 100%;
-	        max-width: auto;
-	        border-radius: 16px;
-        }
-    }
-
-    		        /*--PRODUCTOS--*/
-    .main-productos {
-        display: flex;
-	    flex-direction: column;
-        padding: 20px;
-        .productos-bg-bordes {
-	        background-color: rgb(245, 196, 204);
-	        border-radius: 30px;
-	        gap: 30px;
-            display: flex;
-	        flex-direction: column;
-            padding: 20px;
-            .main-h3{
-                color: rgb(26, 26, 26);
-                font-size: 1.2rem;
-                text-transform: uppercase;
-	            padding-top: 10px;
-	            text-align: center;
-            }
-            .productos-indumentaria {
-	            display: grid;
-	            grid-template-columns: repeat(3, 1fr);
-	            gap: 20px;
-                .productos-np{
-                    display: flex;
-                    flex-direction: column;
-                    justify-content: center;
-                    align-items: center;
-	                width: 100%;
-	                position: relative;
-                    .novedad h4{
-	                    color: white;
-                        background-color: black;
-                        position: absolute;
-                        right: -10px;
-                        padding: 5px;
-                        margin: 28px;
-	                    font-size: 15px;
-	                    border-radius: 10px;
-                    }
-                    .img {
-	                    margin: 20px;
-                        border-radius: 30px;
-	                    width: 90%;
-	                    transition: transform 0.2s ease;
-                        &:hover{
-                            transform: scale(1.1);
-                        }
-                    }
-                    .codigo-precio {
-	                    text-align: center;
-                        color: rgb(26, 26, 26);
-                        font-size: 1rem;
-	                    padding: 5px;
-                        background-color: rgb(0, 86, 179);
-	                    color:rgb(204, 204, 204);
-	                    border-radius: 10px;
-                    }
-                }
-            }
-        }
-    }
-    		        /*--COMO COMPRAR--*/
-    .main-comprar {
-	    list-style: none;
-        padding: 0;
-        margin: 30px auto;
-        li{
-            background-color: rgb(245, 196, 204);
-            border: 1px solid black;
-            border-radius: 8px;
-            margin-bottom: 12px;
-	        padding: 14px 20px;
-        }
-    }
-    		        /*--CONTACTO--*/
-    .main-contacto {
-        list-style: none;
-        padding: 0;
-        margin: 30px auto;
-        max-width: 440px;
-        li {
-  	        background-color: rgb(245, 196, 204);
-            border: 1px solid black;
-            border-radius: 8px;  
-            margin-bottom: 12px;       
-            text-align: center;
-            transition: transform  0.2s ease;
-	        display: flex;
-	        flex-direction: column;
-            &:hover{
-                background-color: rgb(0, 86, 179);
-	            transform: translateY(-3px);
-            }
-            &:last-child{
-                border: none;
-                background: none;
-                padding: 0;
-                margin-top: 20px;
-            }
-            a{
-                padding: 14px 20px;
-                color:rgb(51, 51, 51) ;
-                text-decoration: none;
-                margin: 0;
-                &:hover{
-                    color:rgb(204, 204, 204);
-                }
-            }
-            iframe {
-                border-radius: 10px; 
-                width: 100%;
-                max-width: 440px;
-                height: 300px;
-            }
-        }
-        .direccion{
-            padding: 14px 20px;
-            color:rgb(51, 51, 51) ;
-            text-decoration: none;
-            margin: 0;
-            &:hover{
-                color:rgb(204, 204, 204);
-            }
-        }
-    }
-                /*-- RECLAMOS--*/
-    .main-reclamos {
-	    display: flex;
-	    justify-content: space-evenly;
-        text-align: center;
-	    gap: 10px;
-        div {
-	        background-color: rgb(245, 196, 204);
-            border: 1px solid black;
-            border-radius: 8px;
-            margin-bottom: 10px;
-	        padding: 5px 20px;
-            label{
-	            font-size: 1.2rem;
-            }
-            input {
-	        padding: 10px;
-	        border: 1px solid rgb(51, 51, 51);
-	        border-radius: 10px;
-	        width: 100%;
-	        margin-bottom: 10px;
-        }
-        }
-    }
-    .main-comentarios {
-	    display: flex;
-	    flex-direction: column;
-        text-align: center;
-	    background-color: rgb(245, 196, 204);
-        border: 1px solid black;
-        border-radius: 8px;
-        margin-bottom: 10px;
-	    padding: 5px 20px;
-        label{
-	        font-size: 1.2rem;
-        }
-        textarea {
-	        padding: 10px;
-	        padding-bottom: 50px;
-	        border: 1px solid rgb(51, 51, 51);
-	        border-radius: 10px;
-	        width: 100%;
-	        margin-bottom: 20px;
-        }           
-    }
-    .reclamo-enviar {
-	    display: flex;
-	    justify-content: center;
-        input{
-	        padding:8px 16px;
-	        border-radius: 10px;
-	        font-size: 1rem;
-	        background-color: rgb(245, 196, 204);
-	        color:rgb(51, 51, 51);
-	        border: 1px solid rgb(51, 51, 51);
-            &:hover{
-                background-color: rgb(0, 86, 179);
-	            color:rgb(204, 204, 204);
-            }
-        }
-    }
-    																		/*----PIE DE PAGINA------*/
-
-footer {
-	background-color: rgb(26, 26, 26);
-	color: rgb(255, 255, 255);
-	padding: 40px 20px 20px 20px;
-    .accordion{
-	    margin: -15px;
-	    padding: 0;
-        .accordion-item {
-            background-color: rgb(26, 26, 26);
-	        color: rgb(255, 255, 255);
-            border: none;
-	        position: relative;
-	        display: flex;
-	        justify-content: center; 
-	        align-items: center;
-	        flex-direction: column;
-            box-shadow: none;
-            .accordion-button {
-                background-color: rgb(26, 26, 26);
-                color: rgb(255, 255, 255);
-	            font-size: 18px;
-	            text-transform: uppercase;
-                box-shadow: none;
-                &::after{
-                    filter: invert(1) brightness(2);
-	                position: absolute;
-	                margin-left: 0;
-	                right: -20px;
-                }
-            }        
-        }
-        .footer-contenedor {
-	        max-width: 1200px;
-	        margin: 0 auto;
-	        display: flex;
-	        flex-wrap: wrap;
-	        justify-content: space-between;
-	        gap: 30px;
-            .footer-enlaces {
-	            flex: 1;
-	            min-width: 250px;
-                .footer-titulos {
-	                font-size: 15px;
-	                margin-bottom: 20px;
-	                text-transform: uppercase;
-	                letter-spacing: 1px;
-	                border-bottom: 2px solid rgb(51, 51, 51);
-	                padding-bottom: 8px;
-                    .footer-nav {
-	                    display: flex;
-	                    flex-direction: column;
-	                    gap: 12px;
-                        .footer-nav a {
-	                        color: rgb(204, 204, 204);
-	                        text-decoration: none;
-	                        font-size: 14px;
-	                        transition: color 0.3s ease;
-                            &:hover{
-                                color: rgb(255, 255, 255);
-                            }
-                        }
-                    }
-                    .footer-medios {
-	                    display: flex;
-	                    flex-wrap: wrap;
-	                    gap: 10px;
-                        .img-medios{
-	                        width: 70px;
-                        }
-                    }
-                }
-            }
-        }
-    }    
-    
-    .copyright-defensa {
-	    text-align: center;
-	    margin-top: 40px;
-	    padding-top: 20px;
-	    border-top: 1px solid rgb(51, 51, 51);
-	    font-size: 13px;
-	    color: rgb(204, 204, 204);
-    }
-}
-													 /*-- WHATSAPP---*/
-.whatsapp {
-	position: fixed;
-	bottom: 70px;
-	right: 70px;
-	width: 40px;
-	height: 40px;
-	border-radius: 50px;
-	z-index: 1000;
-    .whatsapp img {
-	    width: 70px;
-	    height: 70px;
-    }
-}
 													 /*---- MEDIAQUERIE TABLET------*/
 @media (max-width: 768px){
 
